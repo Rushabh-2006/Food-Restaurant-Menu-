@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Regal Flame — About</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a class="logo" href="index.html">
+                <div class="logo-icon">T</div>
+                <div class="logo-text">
+                    <div class="logo-name">The Regal Flame</div>
+                    <div class="logo-tagline">Fine Dine Restaurant</div>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="mainNav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="menu.html">Menu</a>
+                <a class="nav-link active" href="about.html">About</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="login.html">Login</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="phone-number">(+91) 1234567890</div>
+                <button class="btn-reserve" data-reserve>Reserve Table</button>
+            </div>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle menu" id="mobileToggle3">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="why-choose" style="padding-top:120px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About The Regal Flame</h2>
+                    <p class="section-subtitle">Our story, philosophy & the team</p>
+                </div>
+                <section class="about-brand">
+                    <div class="container">
+                        <h2 class="section-title">About the Brand — <span>The Regal Flame Story</span></h2>
+
+                        <div class="brand-content">
+                            <p>
+                                Founded in 2018, <strong>The Regal Flame</strong> began as a dream to bring global cuisine
+                                closer to home.
+                                From delicate Thai curries to handcrafted Italian pasta, every creation is inspired by
+                                passion and perfected by precision.
+                            </p>
+                            <p>
+                                What began as a small kitchen is now a destination for those who believe dining is not
+                                just a meal —
+                                it's an <em>experience</em>.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+<br>
+                    <div>
+                        <h3>The Chef</h3>
+                        <p>Our head chef trained internationally and leads a team committed to flavour precision and
+                            plate presentation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <div class="container">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Real stories from our happy customers</p>
+
+                <div class="review-grid">
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div>
+                                <h3>Priya Kapoor</h3>
+                                <p>⭐⭐⭐⭐⭐</p>
+                            </div>
+                        </div>
+                        <p class="review-text">
+                            “Savoria is pure magic! From the elegant ambience to the incredible flavors — every detail
+                            is thoughtfully crafted.
+                            The chef's special Thai curry was beyond words. Highly recommended for anyone who loves
+                            luxury dining!”
+                        </p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <h3>Arjun Mehta</h3>
+                            <p>⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        “A wonderful experience! The pasta was cooked to perfection, and the staff made us feel right at
+                        home.
+                        Savoria truly brings fine dining to life — elegant, delicious, and unforgettable.”
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div>
+                            <h3>Neha Sharma</h3>
+                            <p>⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        “I celebrated my anniversary here — and it couldn't have been more perfect.
+                        The ambience, the staff, and the desserts… everything was top-notch.
+                        Savoria isn't just a restaurant, it's an experience.”
+                    </p>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-badge">&copy; The Regal Flame — All Rights Reserved</div>
+        </div>
+    </footer>
+
+    <div id="reserveModal" class="modal" aria-hidden="true">
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <h3>Reserve a Table</h3>
+            <form id="reserveForm" class="reserve-form">
+                <input type="text" name="name" placeholder="Full name" required />
+                <input type="tel" name="phone" placeholder="Phone number" required />
+                <input type="email" name="email" placeholder="Email address" />
+                <input type="date" name="date" required />
+                <input type="time" name="time" required />
+                <select name="people" required>
+                    <option value="">Party size</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6+</option>
+                </select>
+                <textarea name="notes" placeholder="Notes (optional)"></textarea>
+                <button type="submit" class="btn btn-primary">Request Reservation</button>
+            </form>
+            <div id="reserveSuccess" class="modal-success" hidden>
+                <p>Thanks — your reservation request has been recorded (frontend-only).</p>
+                <button class="btn btn-outline" id="reserveCloseBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

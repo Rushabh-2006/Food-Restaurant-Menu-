@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>System Settings | The Regal Flame</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">T</div>
+        <div class="header-text">
+          <h2>The Regal Flame</h2>
+          <p>Admin Panel — <span class="highlight">Settings</span></p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="order.html">🧾 Order</a>
+        <a href="menu.html">🍽️ Menu</a>
+        <a href="report.html">💬 Report & Analysis</a>
+        <a href="settings.html" class="active">⚙️ System Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="admin-header">
+        <h1>System Settings</h1>
+      </header>
+
+      <!-- Settings Section -->
+      <section class="settings-section">
+        <div class="settings-menu">
+          <h3>⚙️ Settings Menu</h3>
+          <ul>
+            <li>General Settings</li>
+            <li>Restaurant Info</li>
+            <li>Payment Settings</li>
+            <li>Notification Settings</li>
+            <li>User Permissions</li>
+            <li>System Backup</li>
+            <li>Security Settings</li>
+          </ul>
+        </div>
+
+        <div class="general-settings">
+          <h3>🧾 General Settings</h3>
+          <form id="settingsForm">
+            <label>Restaurant Name:</label>
+            <input type="text" placeholder="The Regal Flame" required>
+
+            <label>Address:</label>
+            <input type="text" placeholder="123, Food Street, Gujarat" required>
+
+            <label>Contact Phone:</label>
+            <input type="text" placeholder="+91 1234567890" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="support@theregalflame.com" required>
+
+            <label>Operating Hours:</label>
+            <input type="text" placeholder="10:00 AM - 11:00 PM" required>
+
+            <label>Delivery Radius (km):</label>
+            <input type="number" placeholder="100" required>
+
+            <label>Minimum Order Amount (₹):</label>
+            <input type="number" placeholder="250" required>
+
+            <label>Delivery Charge (₹):</label>
+            <input type="number" placeholder="30" required>
+
+            <button type="submit" class="save-btn">💾 Save Settings</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        © 2025 The Regal Flame | All Rights Reserved
+      </footer>
+    </main>
+  </div>
+
+  <script src="script1.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

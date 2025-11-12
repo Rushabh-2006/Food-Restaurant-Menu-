@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard — The Regal Flame</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-icon">T</div>
+        <div class="header-text">
+          <h2>The Regal Flame</h2>
+          <p>Admin Panel — <span class="highlight">Dashboard Overview</span></p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="active">🏠 Dashboard</a>
+        <a href="order.html">📅 Order</a>
+        <a href="menu.html">🍽️ Menu</a>
+        <a href="report.html">💬 Report & Analysis</a>
+        <a href="settings.html">⚙️ System Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content beside sidebar -->
+    <main class="main-content">
+      <header class="admin-header">
+        <h1>Dashboard Overview</h1>
+        <div class="admin-actions">
+          <button id="refreshBtn">🔄 Refresh</button>
+          <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+      </header>
+
+      <!-- Whole dashboard in one grid -->
+      <section class="dashboard-grid">
+        <!-- Stats Section -->
+        <div class="stats-section">
+          <div class="stat-card">
+            <h3>Today's Reservations</h3>
+            <p id="resCount">34</p>
+          </div>
+          <div class="stat-card">
+            <h3>Total Revenue</h3>
+            <p id="revenue">₹ 56,200</p>
+          </div>
+          <div class="stat-card">
+            <h3>Total Orders</h3>
+            <p id="customers">22</p>
+          </div>
+          <div class="stat-card">
+            <h3>Menu Items</h3>
+            <p id="popularDish">36</p>
+          </div>
+        </div>
+
+        <!-- Upcoming Reservations -->
+        <div class="card-block">
+          <h2>Upcoming Reservations</h2>
+          <table class="recent-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Guests</th>
+                <th>Phone</th>
+              </tr>
+            </thead>
+            <tbody id="reservationTable">
+              <tr><td>Riya Mehta</td><td>2025-10-31</td><td>7:30 PM</td><td>2</td><td>9876543210</td></tr>
+              <tr><td>Arjun Singh</td><td>2025-10-31</td><td>8:00 PM</td><td>4</td><td>9123456789</td></tr>
+              <tr><td>Sneha Patel</td><td>2025-11-01</td><td>9:00 PM</td><td>3</td><td>7890654321</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Feedback Overview -->
+        <div class="card-block">
+          <h2>Recent Feedback</h2>
+          <div class="feedback-cards">
+            <div class="feedback-card">
+              <h4>“Amazing service and delicious food!”</h4>
+              <p>- Priya Sharma</p>
+            </div>
+            <div class="feedback-card">
+              <h4>“Ambience was top-notch. Loved the desserts!”</h4>
+              <p>- Rohan Desai</p>
+            </div>
+            <div class="feedback-card">
+              <h4>“Perfect place for family dinner. Highly recommended.”</h4>
+              <p>- Kavya Patel</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Top Dishes -->
+        <div class="card-block">
+          <h2>Top Rated Dishes</h2>
+          <div class="dishes-grid">
+            <div class="dish-card">
+              <img src="IMAGES/home3.jpeg" alt="Medu vadaa">
+              <h4>Medu vada</h4>
+              <p>⭐ 4.9</p>
+            </div>
+            <div class="dish-card">
+              <img src="IMAGES/home2a.jpeg" alt="Creamy Soup">
+              <h4>Creamy Soup</h4>
+              <p>⭐ 4.8</p>
+            </div>
+            <div class="dish-card">
+              <img src="IMAGES/home1.jpeg" alt="Chocolate Lava Cake">
+              <h4>Chocolate Lava Cake</h4>
+              <p>⭐ 4.9</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© The Regal Flame — All Rights Reserved</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script1.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

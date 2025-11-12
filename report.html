@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reports & Analysis | The Regal Flame</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">T</div>
+        <div class="header-text">
+          <h2>The Regal Flame</h2>
+          <p>Admin Panel — <span class="highlight">Reports</span></p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="order.html">🧾 Order</a>
+        <a href="menu.html">🍽️ Menu</a>
+        <a href="report.html" class="active">💬 Report & Analysis</a>
+        <a href="settings.html">⚙️ System Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="admin-header">
+        <h1>Reports & Analysis</h1>
+      </header>
+
+      <!-- Top 3 Boxes -->
+      <section class="report-top">
+        <div class="report-box">
+          <h3>📊 Sales Report</h3>
+          <p>Total Sales Today: ₹12,350</p>
+          <p>Monthly Growth: +8.5%</p>
+        </div>
+        <div class="report-box">
+          <h3>🍽️ Menu Analysis</h3>
+          <p>Top-Selling Item: Margherita Pizza</p>
+          <p>Least Ordered: Thai Green Curry</p>
+        </div>
+        <div class="report-box">
+          <h3>👥 Customer Report</h3>
+          <p>New Customers: 54</p>
+          <p>Returning: 128</p>
+        </div>
+      </section>
+
+      <!-- Middle Section -->
+      <section class="report-mid">
+        <div class="mid-box">
+          <h3>💰 Revenue Analysis</h3>
+          <canvas id="revenueChart"></canvas>
+        </div>
+        <div class="mid-box">
+          <h3>🔥 Popular Items</h3>
+          <ul class="popular-list">
+            <li>1. Paneer Butter Masala — ₹280</li>
+            <li>2. Margherita Pizza — ₹300</li>
+            <li>3. Undhiyu — ₹260</li>
+            <li>4. Chocolate brownie — ₹250</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Small Action Boxes -->
+      <section class="action-grid">
+        <div class="action-box">📄 Export PDF</div>
+        <div class="action-box">🖨️ Print Report</div>
+        <div class="action-box">📊 Export Excel</div>
+        <div class="action-box">⏰ Schedule Report</div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        © 2025 The Regal Flame | Admin Panel
+      </footer>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script1.js"></script>
+</body>
+</html>

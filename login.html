@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login | The Regal Flame</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a class="logo" href="index.html">
+        <div class="logo-icon">T</div>
+        <div class="logo-text">
+          <div class="logo-name">The Regal Flame</div>
+          <div class="logo-tagline">Fine Dine Restaurant</div>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="mainNav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="menu.html">Menu</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link active" href="login.html">Login</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-reserve" data-reserve>Reserve Table</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Section -->
+  <main class="login-section">
+    <div class="container">
+      <div class="login-box">
+        <h2>Login to Your Account</h2>
+        <form id="loginForm" class="login-form" novalidate>
+          <input type="email" id="loginEmail" placeholder="Email address" required>
+          <input type="password" id="loginPassword" placeholder="Password" required>
+          <button type="submit" class="btn btn-primary">Login</button>
+          <p class="register-text">Don’t have an account? 
+            <a href="register.html" id="goRegister">Register here</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+   <div id="reserveModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h3>Reserve a Table</h3>
+      <form id="reserveForm" class="reserve-form">
+        <input type="text" name="name" placeholder="Full name" required />
+        <input type="tel" name="phone" placeholder="Phone number" required />
+        <input type="email" name="email" placeholder="Email address" />
+        <input type="date" name="date" required />
+        <input type="time" name="time" required />
+        <select name="people" required>
+          <option value="">Party size</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+        </select>
+        <textarea name="notes" placeholder="Notes (optional)"></textarea>
+        <button type="submit" class="btn btn-primary">Request Reservation</button>
+      </form>
+      <div id="reserveSuccess" class="modal-success" hidden>
+        <p>Thanks — your reservation request has been recorded (frontend-only).</p>
+        <button class="btn btn-outline" id="reserveCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-badge">&copy; The Regal Flame — All Rights Reserved</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
